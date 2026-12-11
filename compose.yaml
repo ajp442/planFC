@@ -92,7 +92,7 @@ services:
   # stacks with COMPOSE_PROFILES=tunnel start it; each stack needs its own
   # tunnel and token. Setup and trade-offs: docs/HOSTING.md.
   cloudflared:
-    image: cloudflare/cloudflared:2026.11.0
+    image: cloudflare/cloudflared:2026.12.0
     profiles: [tunnel]
     # The image's entrypoint is `cloudflared --no-autoupdate`: Dependabot and
     # a release move the version, not the container updating itself.
